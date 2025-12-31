@@ -25,9 +25,3 @@ ipykernel>=6.0.0
 python-dateutil>=2.8.0
 pytz>=2021.1
 
-# Optional: Performance optimization
-# numba>=0.54.0
-
-# Optional: Report generation
-# fpdf2>=2.5.0
-# reportlab>=3.6.0
