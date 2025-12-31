@@ -1,0 +1,90 @@
+{
+  "walk_forward": {
+    "is_sharpe": 0.3362554762079023,
+    "oos_sharpe": 0.5925821010750829,
+    "sharpe_ratio": 1.7622972501678968,
+    "win_rate_ratio": 1.0384114583333335,
+    "avg_return_ratio": 1.343920085816522,
+    "combined_robustness_score": 1.3764423375671586,
+    "is_robust": true,
+    "split_pct": 0.6
+  },
+  "monte_carlo": {
+    "n_simulations": 1000,
+    "median_return": 6.291501595663769,
+    "prob_negative": 0.0,
+    "prob_dd_20": 0.0,
+    "is_robust": true
+  },
+  "parameter_sensitivity": {
+    "entry_z_score": {
+      "min_sharpe": 0.05709828227947847,
+      "max_sharpe": 1.528103461715241,
+      "is_robust": true
+    },
+    "exit_z_score": {
+      "min_sharpe": 0.6527568604203491,
+      "max_sharpe": 0.8071959483107248,
+      "is_robust": true
+    },
+    "lookback_period": {
+      "min_sharpe": 0.6995531015031843,
+      "max_sharpe": 0.8554453492812178,
+      "is_robust": true
+    },
+    "stop_loss_z_score": {
+      "min_sharpe": 0.7336017261121467,
+      "max_sharpe": 0.851049691304677,
+      "is_robust": true
+    }
+  },
+  "regime_analysis": [
+    {
+      "regime": "high_volatility",
+      "trades": 138,
+      "return": 0.46438437095087226,
+      "win_rate": 0.7971014492753623,
+      "avg_trade_return": 0.0033651041373251615,
+      "is_profitable": true
+    },
+    {
+      "regime": "low_volatility",
+      "trades": 138,
+      "return": 0.510610419161943,
+      "win_rate": 0.7971014492753623,
+      "avg_trade_return": 0.0037000755011735004,
+      "is_profitable": true
+    },
+    {
+      "regime": "trending_up",
+      "trades": 243,
+      "return": 0.9303907448926896,
+      "win_rate": 0.7983539094650206,
+      "avg_trade_return": 0.0038287684975007803,
+      "is_profitable": true
+    },
+    {
+      "regime": "trending_down",
+      "trades": 112,
+      "return": 0.3839891713411124,
+      "win_rate": 0.7946428571428571,
+      "avg_trade_return": 0.0034284747441170747,
+      "is_profitable": true
+    },
+    {
+      "regime": "range_bound",
+      "trades": 175,
+      "return": 0.6845490803274337,
+      "win_rate": 0.8457142857142858,
+      "avg_trade_return": 0.003911709030442478,
+      "is_profitable": true
+    }
+  ],
+  "overall_validation": {
+    "walk_forward_pass": true,
+    "monte_carlo_pass": true,
+    "parameter_sensitivity_pass": true,
+    "regime_analysis_pass": true,
+    "all_tests_pass": true
+  }
+}

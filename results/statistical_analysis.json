@@ -1,0 +1,19 @@
+{
+  "cointegration": {
+    "engle_granger_pvalue": 0.010661509745154509,
+    "engle_granger_stat": -3.4088301706167,
+    "hedge_ratio": 1.0075922049253068,
+    "is_cointegrated": true,
+    "johansen_rank": 0
+  },
+  "stationarity": {
+    "adf_pvalue": 0.0,
+    "adf_stat": -3283.631655655885,
+    "is_stationary": true
+  },
+  "mean_reversion": {
+    "half_life": 0.7230072267890818,
+    "hurst_exponent": 0.5981917242946653
+  },
+  "validation_passed": false
+}
